@@ -1,4 +1,4 @@
-# 👋 Hi, I'm enthicVI
+# 👋 Hi, I'm Romu
 
 Welcome to my GitHub profile!  
 I’m passionate about learning, building, and exploring new ideas in programming and technology.
